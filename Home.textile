@@ -1,0 +1,22 @@
+Welcome to the lib wiki!
+<pre><code>//GetParameterFromAngular
+public void doGet(HttpServletRequest request, HttpServletResponse response)
+{
+  GetParameterFromAngular param = new GetParameterFromAngular();
+	`param.Init(request);
+  param.Get("id"); // example of get
+  param.Get("id","paramname"); // with parameters name from angular post
+}</code></pre>
+
+<pre><code>public void doPost(HttpServletRequest request, HttpServletResponse response)
+{
+  GetParameterFromAngular param = new GetParameterFromAngular();
+	param.Init(request);
+  param.Get("id") // example of get
+  param.Get("id","paramname") // with parameters name from angular post
+}</code></pre>
+
+Note: You must first call the Init(request) before doing Get
+GetParameterFromAngular param = new GetParameterFromAngular();
+param.Init(request);
+param.Get("[membername]");
